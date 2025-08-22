@@ -27,7 +27,7 @@ BOT_TOKEN = "7971082679:AAFNvmUMFjQ2utlessC2-b-yjiFBN-c16bA"
 bot = Client("anon",api_id=API_ID,api_hash=API_HASH,bot_token=BOT_TOKEN)
 
 CONFIGS = {}
-GRUPO_DB_ID = -2598567360
+GRUPO_DB_ID = -2322960013
 ADMIN_USER = "luisernesto95"
 
 def create_user(username):
@@ -587,3 +587,4 @@ if __name__ == "__main__":
 		bot.run()
 	except Exception as exc:
 		print(exc)
+
